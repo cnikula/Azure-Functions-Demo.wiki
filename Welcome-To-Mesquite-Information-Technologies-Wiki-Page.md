@@ -1,5 +1,5 @@
 **Tips - Tricks and Gotcha**
-- [Gotcha (1)](https://github.com/UFLIP/UFLIP/wiki/Gotcha)
+- [Gotcha (1)](https://github.com/cnikula/Azure-Functions-Demo/wiki/Gotcha)
 
 - [Tips (1)](https://github.com/UFLIP/UFLIP/wiki/Tips)
 
